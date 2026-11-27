@@ -1,45 +1,29 @@
 # Employee Turnover Prediction
 
-A supervised machine learning project that predicts whether an employee is likely to leave a company based on various job-related and personal factors.
+A supervised machine learning project that predicts employee turnover using Logistic Regression and regularization techniques.
 
 ## Project Overview
 
-Employee turnover can increase recruitment costs, cause project delays and lead to the loss of skilled employees. This project uses Logistic Regression and regularization techniques to predict employee turnover and compare model performance.
+The objective of this project is to predict whether an employee is likely to leave a company based on various job-related and personal factors.
 
 ## Objectives
 
 - Perform data cleaning and preprocessing.
-- Build a baseline Logistic Regression model.
+- Implement baseline Logistic Regression.
 - Implement L1 (Lasso) and L2 (Ridge) regularization.
-- Evaluate models using Accuracy and Precision.
-- Compare model performance through data visualization.
+- Evaluate models using accuracy and precision.
+- Visualize and compare model performance.
 - Recommend the best-performing model.
 
 ## Dataset
 
-The dataset contains 1,350 initial records, reduced to 900 unique records after preprocessing, with 15 input features and one target variable.
+- Original records: 1,350
+- Records after preprocessing: 900
+- Input features: 15
+- Target variable: Employee_Turnover
+- Training and testing ratio: 80:20
 
-### Input Features
-
-- Job Satisfaction
-- Performance Rating
-- Years at Company
-- Work-Life Balance
-- Distance from Home
-- Monthly Income
-- Education Level
-- Age
-- Number of Companies Worked
-- Employee Role
-- Annual Bonus
-- Training Hours
-- Department
-- Annual Bonus Squared
-- Annual Bonus and Training Hours Interaction
-
-### Target Variable
-
-**Employee_Turnover**
+### Target Classes
 
 - 0 — Employee Stayed
 - 1 — Employee Left
@@ -53,13 +37,11 @@ The dataset contains 1,350 initial records, reduced to 900 unique records after 
 - Scikit-learn
 - Jupyter Notebook
 
-## Machine Learning Models
+## Models Implemented
 
-| Model | Regularization |
-|---|---|
-| Baseline Logistic Regression | None |
-| L1 Logistic Regression | Lasso |
-| L2 Logistic Regression | Ridge |
+- Baseline Logistic Regression
+- L1 Regularization (Lasso)
+- L2 Regularization (Ridge)
 
 ## Model Performance
 
@@ -71,24 +53,27 @@ The dataset contains 1,350 initial records, reduced to 900 unique records after 
 
 ## Conclusion
 
-The Baseline Logistic Regression achieved the highest accuracy and precision in the current evaluation. Among the regularized models, L2 (Ridge) performed better than L1 (Lasso).
-
-Regularization helps reduce the risk of overfitting and improve model generalization. Further hyperparameter tuning and cross-validation may help improve predictive performance.
-
-## Future Improvements
-
-- Hyperparameter tuning using GridSearchCV.
-- Cross-validation.
-- Feature importance analysis.
-- Interactive prediction dashboard.
-- Model deployment.
+Baseline Logistic Regression achieved the highest accuracy and precision in the current evaluation. Among the regularized models, L2 regularization performed better than L1 regularization.
 
 ## Installation
 
-Clone the repository and install the required dependencies:
+Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Open `Employee_Turnover.ipynb` using Jupyter Notebook and execute all cells.
+Launch Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Open Employee_Turnover.ipynb and execute all cells.
+
+## Future Improvements
+
+- Hyperparameter tuning
+- Cross-validation
+- Feature importance analysis
+- Model deployment
